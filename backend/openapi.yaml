@@ -1,0 +1,24 @@
+openapi: 3.0.1
+info:
+  title: OneOnOne Service
+  version: '1.0'
+paths:
+  /people/{personId}/notes/latest/summary:
+    get:
+      operationId: getLatestSummary
+      parameters:
+        - in: path
+          name: personId
+          required: true
+          schema:
+            type: string
+      responses:
+        '200':
+          description: OK
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  summary:
+                    type: string

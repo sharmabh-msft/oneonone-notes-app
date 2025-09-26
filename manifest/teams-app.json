@@ -1,0 +1,26 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/teams/v1.16/MicrosoftTeams.schema.json",
+  "manifestVersion": "1.16",
+  "version": "1.0.0",
+  "id": "REPLACE-WITH-YOUR-GUID",
+  "packageName": "com.example.oneonone",
+  "name": { "short": "1:1 Notes", "full": "1:1 Notes & Actions" },
+  "developer": {
+    "name": "YourOrg",
+    "websiteUrl": "https://example.com",
+    "privacyUrl": "https://example.com/privacy",
+    "termsOfUseUrl": "https://example.com/terms"
+  },
+  "webApplicationInfo": {
+    "id": "YOUR-AZURE-APP-ID",
+    "resource": "api://YOUR-AZURE-APP-ID"
+  },
+  "staticTabs": [
+    { "entityId": "home", "name": "Home", "contentUrl": "https://localhost:3000", "scopes": ["personal"] }
+  ],
+  "meetingExtensionDefinition": {
+    "tabs": [
+      { "entityId": "panel", "scopes": ["meetingSidePanel"], "contentUrl": "https://localhost:3000/meeting?meetingId={meetingId}" }
+    ]
+  }
+}
